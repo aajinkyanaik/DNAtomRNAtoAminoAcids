@@ -1,0 +1,2 @@
+# DNAtomRNAtoAminoAcids
+Hey! So this was a fun project I did for Biology class 4 years ago. The orignal files are on my replit and I just copied them here. I also changed the code a little. It takes a DNA sequence as input and converts it to an amino acid sequence.
